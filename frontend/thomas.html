@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Томас Мюллер - Преподаватель немецкого</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <h1>LingvaSchool</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="teachers.html">Преподаватели</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="teacher-profile">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="teachers.html">Преподаватели</a> &gt; <span>Томас Мюллер</span>
+                </div>
+                
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        
+                    </div>
+                    <div class="profile-info">
+                        <h2>Томас Мюллер</h2>
+                        <p class="profile-lang">Преподаватель немецкого языка</p>
+                        <p class="profile-exp">Опыт преподавания: 7 лет</p>
+                        <p class="profile-edu">Образование: Берлинский университет</p>
+                        <p class="profile-price">Стоимость урока: 1600 руб./час</p>
+                        <a href="#contact-form" class="btn">Записаться на урок</a>
+                    </div>
+                </div>
+                
+                <div class="tabs" id="teacherTabs">
+                    <div class="tabs-nav">
+                        <button class="tab-btn active" data-tab="about">Обо мне</button>
+                        <button class="tab-btn" data-tab="method">Методика</button>
+                        <button class="tab-btn" data-tab="reviews">Отзывы</button>
+                    </div>
+                    
+                    <div class="tabs-content">
+                        <div class="tab-pane active" id="about">
+                            <h3>Обо мне</h3>
+                            <p>Guten Tag! Я из Германии, преподаю немецкий 7 лет. Специализируюсь на деловом немецком и подготовке к экзамену TestDaF.</p>
+                            <p>Живу в России 5 лет, прекрасно понимаю трудности русскоговорящих студентов.</p>
+                        </div>
+                        
+                        <div class="tab-pane" id="method">
+                            <h3>Методика преподавания</h3>
+                            <p>Системный подход к грамматике + много живого общения.</p>
+                            <ul>
+                                <li>Немецкий для бизнеса и работы</li>
+                                <li>Подготовка к TestDaF, Goethe-Zertifikat</li>
+                                <li>Использую немецкие фильмы и прессу</li>
+                                <li>Акцент на произношение</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="reviews">
+                            <h3>Отзывы студентов</h3>
+                            <div class="review-item">
+                                <p>"Благодаря Томасу я получил работу в немецкой компании!"</p>
+                                <span>- Сергей, 32 года</span>
+                            </div>
+                            <div class="review-item">
+                                <p>"Самый структурированный курс немецкого, который я встречал."</p>
+                                <span>- Елена, 29 лет</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form" id="contact-form">
+                    <h3>Записаться на пробный урок</h3>
+                    <form id="lessonForm">
+                        <div class="form-group">
+                            <label for="studentName">Ваше имя:</label>
+                            <input type="text" id="studentName" placeholder="Иван Иванов">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentPhone">Телефон:</label>
+                            <input type="tel" id="studentPhone" placeholder="+7 (900) 123-45-67">
+                        </div>
+		<div class="form-group">
+    		<label for="lessonTime">Удобное время:</label>
+    		<select id="lessonTime">
+        		<option value="">Выберите время</option>
+       			 <option value="morning">Утро (9:00-12:00)</option>
+       			 <option value="day">День (13:00-17:00)</option>
+       			 <option value="evening">Вечер (18:00-21:00)</option>
+    		</select>
+		</div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 LingvaSchool. Онлайн-школа иностранных языков.</p>
+            <p>Сайт разработан: Буниатян Алина, студентка группы ПРИ23/1 ННГАСУ</p>
+        </div>
+    </footer>
+
+    <script src="js_scripts.js"></script>
+</body>
+</html>

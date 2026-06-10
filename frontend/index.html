@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingvaSchool - Онлайн-школа иностранных языков</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-language"></i> LingvaSchool</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="teachers.html">Преподаватели</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Герой-секция -->
+        <section class="hero">
+            <div class="container">
+                <h2>Изучайте языки онлайн с лучшими преподавателями</h2>
+                <p>6 языков, 6 профессиональных учителей, индивидуальный подход</p>
+                <a href="#application" class="btn">Оставить заявку</a>
+            </div>
+        </section>
+
+               <!-- Секция языков -->
+        <section class="languages">
+            <div class="container">
+                <h2>Изучайте 6 популярных языков</h2>
+                <p class="section-subtitle">Выберите язык, который хотите освоить с профессиональным преподавателем</p>
+                
+                <div class="languages-grid">
+                    <!-- Первый ряд -->
+                    <div class="lang-row">
+                        <div class="lang-card">
+                            <div class="lang-icon">EN</div>
+                            <h3>Английский</h3>
+                            <p>Самый популярный язык в мире</p>
+                            <p class="lang-teacher">Преподаватель: Анна</p>
+                        </div>
+                        
+                        <div class="lang-card">
+                            <div class="lang-icon">ES</div>
+                            <h3>Испанский</h3>
+                            <p>Язык страсти и культуры</p>
+                            <p class="lang-teacher">Преподаватель: Мария</p>
+                        </div>
+                        
+                        <div class="lang-card">
+                            <div class="lang-icon">DE</div>
+                            <h3>Немецкий</h3>
+                            <p>Язык бизнеса и технологий</p>
+                            <p class="lang-teacher">Преподаватель: Томас</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Второй ряд -->
+                    <div class="lang-row">
+                        <div class="lang-card">
+                            <div class="lang-icon">FR</div>
+                            <h3>Французский</h3>
+                            <p>Язык любви и искусства</p>
+                            <p class="lang-teacher">Преподаватель: Софи</p>
+                        </div>
+                        
+                        <div class="lang-card">
+                            <div class="lang-icon">CN</div>
+                            <h3>Китайский</h3>
+                            <p>Самый распространенный язык</p>
+                            <p class="lang-teacher">Преподаватель: Ли Вэй</p>
+                        </div>
+                        
+                        <div class="lang-card">
+                            <div class="lang-icon">JP</div>
+                            <h3>Японский</h3>
+                            <p>Язык аниме и технологий</p>
+                            <p class="lang-teacher">Преподаватель: Юки</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с формой заявки -->
+        <section class="application" id="application">
+            <div class="container">
+                <h2>Оставьте заявку на пробный урок</h2>
+                <form id="applicationForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя:</label>
+                        <input type="text" id="name" placeholder="Иван Иванов">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Ваш телефон:</label>
+                        <input type="tel" id="phone" placeholder="+7 (900) 123-45-67">
+                    </div>
+                    <div class="form-group">
+                        <label for="question">Ваш вопрос или язык:</label>
+                        <textarea id="question" placeholder="Интересует английский для начинающих..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">Отправить заявку</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Секция для будущего слайдера отзывов -->
+        <section class="reviews">
+            <div class="container">
+                <h2>Отзывы наших студентов</h2>
+                <div class="reviews-slider">
+                    <!-- Сюда вставим слайдер позже -->
+                    <p>Здесь будет слайдер с отзывами (скрипт №4)</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 LingvaSchool. Онлайн-школа иностранных языков.</p>
+            <p>Сайт разработан: Буниатян Алиной, студентка группы ПРИ23/1 ННГАСУ</p>
+ 
+        </div>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="js_scripts.js"></script>
+</body>
+</html>

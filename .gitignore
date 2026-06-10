@@ -1,0 +1,12 @@
+# Папка с зависимостями Node.js
+node_modules/
+
+# Файл с секретными ключами 
+backend/.env
+
+# База данных 
+backend/database/*.db
+
+# Логи и временные файлы
+*.log
+.DS_Store

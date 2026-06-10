@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Смирнова - Преподаватель английского</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-language"></i> LingvaSchool</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="teachers.html">Преподаватели</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="teacher-profile">
+            <div class="container">
+                <!-- Хлебные крошки -->
+                <div class="breadcrumbs">
+                    <a href="teachers.html">Преподаватели</a> &gt; <span>Анна Смирнова</span>
+                </div>
+            
+                <!-- Основная информация -->
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        
+                    </div>
+                    <div class="profile-info">
+                        <h2>Анна Смирнова</h2>
+                        <p class="profile-lang">Преподаватель английского языка</p>
+                        <p class="profile-exp">Опыт преподавания: 8 лет</p>
+                        <p class="profile-edu">Образование: МГУ, факультет иностранных языков</p>
+                        <a href="#contact-form" class="btn">Записаться на урок</a>
+                    </div>
+                </div>
+                
+                <!-- ВКЛАДКИ (ТАБЫ) -->
+                <div class="tabs" id="teacherTabs">
+                    <div class="tabs-nav">
+                        <button class="tab-btn active" data-tab="about">Обо мне</button>
+                        <button class="tab-btn" data-tab="method">Методика</button>
+                        <button class="tab-btn" data-tab="reviews">Отзывы</button>
+                    </div>
+                    
+                    <div class="tabs-content">
+                        <div class="tab-pane active" id="about">
+                            <h3>Обо мне</h3>
+                            <p>Здравствуйте! Меня зовут Анна, и я преподаю английский язык уже 8 лет. За это время я помогла более 200 студентам достичь своих целей.</p>
+                            <p>Специализируюсь на подготовке к экзаменам IELTS и TOEFL, а также на бизнес-английском.</p>
+                        </div>
+                        
+                        <div class="tab-pane" id="method">
+                            <h3>Методика преподавания</h3>
+                            <p>Использую коммуникативный подход: мы много говорим на английском с первого занятия.</p>
+                            <ul>
+                                <li>Индивидуальная программа для каждого студента</li>
+                                <li>Современные учебные материалы</li>
+                                <li>Интерактивные задания и игры</li>
+                                <li>Регулярное тестирование прогресса</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-pane" id="reviews">
+                            <h3>Отзывы студентов</h3>
+                            <div class="review-item">
+                                <p>"За 6 месяцев занятий с Анной я смог сдать IELTS на 7.5! Спасибо!"</p>
+                                <span>- Игорь, 28 лет</span>
+                            </div>
+                            <div class="review-item">
+                                <p>"Анна - прекрасный преподаватель. Занятия всегда интересные и эффективные."</p>
+                                <span>- Мария, 34 года</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Форма записи -->
+                <div class="contact-form" id="contact-form">
+                    <h3>Записаться на пробный урок</h3>
+                    <form id="lessonForm">
+                        <div class="form-group">
+                            <label for="studentName">Ваше имя:</label>
+                            <input type="text" id="studentName" placeholder="Иван Иванов">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentPhone">Телефон:</label>
+                            <input type="tel" id="studentPhone" placeholder="+7 (900) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="lessonTime">Удобное время:</label>
+                            <select id="lessonTime">
+                                <option value="">Выберите время</option>
+                                <option value="morning">Утро (9:00-12:00)</option>
+                                <option value="day">День (13:00-17:00)</option>
+                                <option value="evening">Вечер (18:00-21:00)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn">Записаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 LingvaSchool. Онлайн-школа иностранных языков.</p>
+            <p>Сайт разработан: Буниатян Алина, студентка группы ПРИ23/1 ННГАСУ</p>
+        </div>
+    </footer>
+
+    <script src="js_scripts.js"></script>
+</body>
+</html>

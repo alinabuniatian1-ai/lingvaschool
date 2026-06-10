@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - LingvaSchool</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .auth-container h2 { text-align: center; color: #8a4b53; margin-bottom: 30px; }
+        .auth-container input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #ffebee;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+        .auth-container input:focus { border-color: #40e0d0; outline: none; }
+        .auth-container button { width: 100%; padding: 12px; margin-top: 10px; }
+        .auth-link { text-align: center; margin-top: 20px; }
+        .error-message { color: #e74c3c; text-align: center; margin-bottom: 15px; }
+        .success-message { color: #27ae60; text-align: center; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><h1><i class="fas fa-language"></i> LingvaSchool</h1></div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="teachers.html">Преподаватели</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="register.html">Регистрация</a></li>
+                    <li><a href="login.html">Вход</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <div class="auth-container">
+        <h2>📝 Регистрация</h2>
+        <div id="errorMessage" class="error-message"></div>
+        <form id="registerForm">
+            <input type="text" id="name" placeholder="Ваше имя" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="tel" id="phone" placeholder="Телефон (необязательно)">
+            <input type="password" id="password" placeholder="Пароль (минимум 6 символов)" required>
+            <button type="submit" class="btn">Зарегистрироваться</button>
+        </form>
+        <div class="auth-link"><p>Уже есть аккаунт? <a href="login.html">Войти</a></p></div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 LingvaSchool. Онлайн-школа иностранных языков.</p>
+        </div>
+    </footer>
+
+    <script>
+        const API_URL = 'http://localhost:3000/api';
+        
+        document.getElementById('registerForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const password = document.getElementById('password').value;
+            
+            const errorDiv = document.getElementById('errorMessage');
+            errorDiv.textContent = '';
+            
+            try {
+                const res = await fetch(`${API_URL}/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, phone, password })
+                });
+                const data = await res.json();
+                if (res.ok) {
+                    localStorage.setItem('token', data.token);
+                    localStorage.setItem('user', JSON.stringify(data.user));
+                    errorDiv.style.color = '#27ae60';
+                    errorDiv.textContent = '✅ Регистрация успешна! Перенаправление...';
+                    setTimeout(() => window.location.href = 'index.html', 1500);
+                } else {
+                    errorDiv.textContent = data.error || 'Ошибка регистрации';
+                }
+            } catch {
+                errorDiv.textContent = 'Ошибка подключения к серверу. Запустите сервер командой: node server.js';
+            }
+        });
+        
+        document.getElementById('menuToggle').addEventListener('click', () => {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
